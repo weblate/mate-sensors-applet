@@ -1,21 +1,23 @@
-# 
+#
 # Translators:
 # Stefano Karapetsas <stefano@karapetsas.com>, 2018
 # Francesc Famadas, 2018
 # Robert Antoni Buj i Gelonch <rbuj@fedoraproject.org>, 2019
-# 
+# naly zzwd <xeanhort007@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2022-10-29 15:34+0200\n"
-"PO-Revision-Date: 2018-10-04 17:41+0000\n"
-"Last-Translator: Robert Antoni Buj i Gelonch <rbuj@fedoraproject.org>, 2019\n"
-"Language-Team: Catalan (https://app.transifex.com/mate/teams/13566/ca/)\n"
+"PO-Revision-Date: 2026-12-14 09:52+0000\n"
+"Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
+"Language-Team: Catalan <https://translate.fedoraproject.org/projects/mate-"
+"desktop/help-documentation/mate-sensors-applet-help/ca/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ca\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
@@ -30,7 +32,7 @@ msgstr "Versió 2.1 del manual de la miniaplicació de sensors"
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:31
 msgid "<year>2015-2021</year> <holder>MATE Documentation Team</holder>"
-msgstr ""
+msgstr "<year>2015-2021</year> <holder>MATE Documentation Team</holder>"
 
 #. (itstool) path: articleinfo/copyright
 #: C/index.docbook:35
@@ -151,12 +153,12 @@ msgstr ""
 #. (itstool) path: listitem/para
 #: C/index.docbook:166
 msgid "ACPI thermal zones, via the Linux kernel ACPI modules"
-msgstr ""
+msgstr "Zones tèrmiques ACPI, mitjançant els mòduls ACPI del nucli Linux"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:170
 msgid "Linux kernel i2c modules"
-msgstr ""
+msgstr "Mòduls i2c del nucli Linux"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:173
@@ -166,6 +168,9 @@ msgid ""
 "type=\"http\">i2c</ulink> modules distributed directly with the kernel "
 "(kernel 2.6)"
 msgstr ""
+"Mitjançant el sistema de fitxers sysfs i els mòduls <ulink url=\"http://"
+"secure.netroedge.com/~lm78/kernel26.html\" type=\"http\">i2c</ulink> "
+"distribuïts directament amb el nucli (nucli 2.6)"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:179
@@ -174,6 +179,9 @@ msgid ""
 "url=\"http://secure.netroedge.com/~lm78/kernel26.html\" "
 "type=\"http\">lm_sensors and i2c</ulink> packages (kernel 2.4)"
 msgstr ""
+"Mitjançant el sistema de fitxers proc i els mòduls i2c dels paquets <ulink "
+"url=\"http://secure.netroedge.com/~lm78/kernel26.html\" type=\"http\">"
+"lm_sensors i i2c</ulink> (nucli 2.4)"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:185
@@ -182,6 +190,9 @@ msgid ""
 "url=\"http://secure.netroedge.com/~lm78/kernel26.html\" "
 "type=\"http\">lm_sensors</ulink> package"
 msgstr ""
+"Mitjançant la biblioteca libsensors que proporciona el paquet <ulink "
+"url=\"http://secure.netroedge.com/~lm78/kernel26.html\" type=\"http\">"
+"lm_sensors</ulink>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:195
@@ -189,6 +200,8 @@ msgid ""
 "Linux kernel <ulink url=\"http://people.debian.org/~dz/i8k/00-README\" "
 "type=\"http\">i8k</ulink> module (for Dell Inspiron Laptops)."
 msgstr ""
+"Mòdul <ulink url=\"http://people.debian.org/~dz/i8k/00-README\" "
+"type=\"http\">i8k</ulink> del nucli Linux (per a portàtils Dell Inspiron)."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:201
@@ -196,16 +209,18 @@ msgid ""
 "Linux kernel <ulink url=\"http://ibm-acpi.sourceforge.net/\" "
 "type=\"http\">ibm-acpi</ulink> module (for IBM Laptops)."
 msgstr ""
+"Mòdul <ulink url=\"http://ibm-acpi.sourceforge.net/\" type=\"http\">ibm-"
+"acpi</ulink> del nucli Linux (per a portàtils IBM)."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:207
 msgid "Linux kernel PowerPC modules therm_adt746x and therm_windtunnel."
-msgstr ""
+msgstr "Mòduls therm_adt746x i therm_windtunnel del nucli Linux per a PowerPC."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:211
 msgid "Linux kernel iMac G5 Windfarm module."
-msgstr ""
+msgstr "Mòdul Windfarm del nucli Linux per a l'iMac G5."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:215
@@ -214,6 +229,9 @@ msgid ""
 "type=\"http\">hddtemp</ulink> daemon for reading temperatures from "
 "S.M.A.R.T. equipped disks."
 msgstr ""
+"Dimoni <ulink url=\"http://www.guzu.net/linux/hddtemp.php\" type=\"http\">"
+"hddtemp</ulink> per llegir les temperatures dels discs equipats amb "
+"S.M.A.R.T."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:221
@@ -222,6 +240,8 @@ msgid ""
 "url=\"http://sourceforge.net/projects/omke\">Omnibook</ulink> module. (for "
 "HP and Toshiba Satellite Laptops)"
 msgstr ""
+"Mòdul <ulink url=\"http://sourceforge.net/projects/omke\">Omnibook</ulink> "
+"del nucli Linux (per a portàtils HP i Toshiba Satellite)."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:227
@@ -230,6 +250,9 @@ msgid ""
 "url=\"ftp://download.nvidia.com/XFree86/nvidia-settings/\"> nvidia-"
 "settings</ulink> )."
 msgstr ""
+"Targetes gràfiques NVIDIA mitjançant libNVCtrl (inclosa amb <ulink "
+"url=\"ftp://download.nvidia.com/XFree86/nvidia-settings/\"> nvidia-settings</"
+"ulink> )."
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:162
@@ -237,6 +260,8 @@ msgid ""
 "A number of sensor interfaces are supported, which should be configured "
 "before adding MATE Sensors Applet to the panel: <_:itemizedlist-1/>"
 msgstr ""
+"S'admeten diverses interfícies de sensors, que s'han de configurar abans "
+"d'afegir la miniaplicació de sensors de MATE al tauler: <_:itemizedlist-1/>"
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:236
@@ -246,6 +271,10 @@ msgid ""
 "<guimenu>Add to Panel</guimenu> <guimenuitem>Hardware Sensors "
 "Monitor</guimenuitem> </menuchoice>."
 msgstr ""
+"Per afegir la <application>miniaplicació de sensors de MATE</application> a "
+"un tauler, feu clic dret al tauler per obrir-ne el menú emergent i, després, "
+"trieu <menuchoice> <guimenu>Afegeix al tauler</guimenu> <guimenuitem>Monitor "
+"dels sensors del maquinari</guimenuitem> </menuchoice>."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:247
@@ -260,6 +289,10 @@ msgid ""
 " and will display a sensible default sensor if found (such as the "
 "temperature of the CPU)."
 msgstr ""
+"Quan afegiu la <application>miniaplicació de sensors de MATE</application> a "
+"un tauler per primer cop, la miniaplicació cercarà tots els sensors "
+"disponibles que pugui monitorar i, si en troba, en mostrarà un de raonable "
+"per defecte (com ara la temperatura de la CPU)."
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:251
@@ -269,6 +302,10 @@ msgid ""
 "</menuchoice> menu item (see <xref linkend=\"sensors-applet-"
 "preferences\"/>)."
 msgstr ""
+"Després, la majoria d'usuaris voldran personalitzar la visualització al seu "
+"gust, cosa que es pot fer amb l'element de menú <menuchoice> <guimenuitem>"
+"Preferències</guimenuitem> </menuchoice> (vegeu <xref linkend=\"sensors-"
+"applet-preferences\"/>)."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:262
@@ -294,6 +331,8 @@ msgid ""
 "The <menuchoice><guimenuitem>Preferences</guimenuitem></menuchoice> window "
 "contains the following tabbed sections:"
 msgstr ""
+"La finestra <menuchoice><guimenuitem>Preferències</guimenuitem></menuchoice> "
+"conté les pestanyes següents:"
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:287
@@ -303,7 +342,7 @@ msgstr "Opcions generals"
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:290
 msgid "<guilabel>Display sensors in panel as</guilabel>"
-msgstr ""
+msgstr "<guilabel>Mostra els sensors al tauler com</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:294
@@ -314,16 +353,21 @@ msgid ""
 " sensor. A graph can also be displayed for each sensor, showing the "
 "progression of the sensor value over time."
 msgstr ""
+"Aquesta opció selecciona si els sensors es mostren al tauler amb la seva "
+"etiqueta o icona i el seu valor, sense cap identificador i només amb el "
+"valor, o simplement amb la icona de cada sensor. També es pot mostrar una "
+"gràfica per a cada sensor, que mostra l'evolució del valor del sensor al "
+"llarg del temps."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:300
 msgid "Default: icon with value."
-msgstr ""
+msgstr "Per defecte: icona amb el valor."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:304
 msgid "<guilabel>Preferred position of sensor values</guilabel>"
-msgstr ""
+msgstr "<guilabel>Posició preferida dels valors dels sensors</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:308
@@ -331,11 +375,13 @@ msgid ""
 "Sensors can be display with either their value beside their icon / label, or"
 " with the value shown below the icon / label."
 msgstr ""
+"Els sensors es poden mostrar amb el valor al costat de la icona o "
+"l'etiqueta, o bé amb el valor a sota de la icona o l'etiqueta."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:311
 msgid "Default: beside labels / icons."
-msgstr ""
+msgstr "Per defecte: al costat de les etiquetes o de les icones."
 
 #. (itstool) path: note/para
 #: C/index.docbook:314
@@ -344,11 +390,14 @@ msgid ""
 "best position to ensure all sensor elements are visible will be used "
 "instead."
 msgstr ""
+"Si no hi ha prou espai al tauler per utilitzar la posició sol·licitada, "
+"s'utilitzarà la millor posició per garantir que tots els elements dels "
+"sensors siguin visibles."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:321
 msgid "<guilabel>Graph size (pixels)</guilabel>"
-msgstr ""
+msgstr "<guilabel>Mida de la gràfica (píxels)</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:325
@@ -357,16 +406,19 @@ msgid ""
 "width of the graph (when displayed on either the top or bottom panel) or the"
 " height of the graph (when displayed on the left or right panel)."
 msgstr ""
+"Quan els sensors es mostren com a gràfiques, la mida de la gràfica "
+"n'estableix l'amplada (quan es mostra al tauler superior o inferior) o "
+"l'alçada (quan es mostra al tauler esquerre o dret)."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:329
 msgid "Default: 42 pixels."
-msgstr ""
+msgstr "Per defecte: 42 píxels."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:333
 msgid "<guilabel>Temperature scale</guilabel>"
-msgstr ""
+msgstr "<guilabel>Escala de temperatura</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:337
@@ -374,31 +426,35 @@ msgid ""
 "Which scale to use for temperature sensors (Kelvin, Fahrenheit or Celsius "
 "are supported)."
 msgstr ""
+"L'escala que s'utilitza per als sensors de temperatura (s'admeten Kelvin, "
+"Fahrenheit i Celsius)."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:339
 msgid "Default: Celsius."
-msgstr ""
+msgstr "Per defecte: Celsius."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:343
 msgid "<guilabel>Update interval</guilabel>"
-msgstr ""
+msgstr "<guilabel>Interval d'actualització</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:347
 msgid "How often to update the values of each sensor shown within the panel."
 msgstr ""
+"Amb quina freqüència s'actualitzen els valors de cada sensor que es mostra "
+"al tauler."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:349
 msgid "Default: 2 seconds."
-msgstr ""
+msgstr "Per defecte: 2 segons."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:353
 msgid "<guilabel>Display notifications</guilabel>"
-msgstr ""
+msgstr "<guilabel>Mostra les notificacions</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:357
@@ -406,16 +462,18 @@ msgid ""
 "If enabled, MATE Sensors Applet will display notifications to the user when "
 "alarm conditions occur."
 msgstr ""
+"Si està activat, la miniaplicació de sensors de MATE mostrarà notificacions "
+"a l'usuari quan es produeixin condicions d'alarma."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:359
 msgid "Default: Enabled."
-msgstr ""
+msgstr "Per defecte: activat."
 
 #. (itstool) path: note/para
 #: C/index.docbook:361
 msgid "Alarms for individual sensors must also be enabled."
-msgstr ""
+msgstr "També cal que les alarmes de cada sensor estiguin activades."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:372
@@ -426,16 +484,19 @@ msgstr "Sensors"
 #: C/index.docbook:378
 msgid "A fixed ID to identify the sensor within its interface."
 msgstr ""
+"Un identificador fix per identificar el sensor dins de la seva interfície."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:382
 msgid "A user selectable icon to identify the sensor within the panel."
 msgstr ""
+"Una icona que l'usuari pot seleccionar per identificar el sensor al tauler."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:387
 msgid "A user editable label to identify the sensor within the panel."
 msgstr ""
+"Una etiqueta que l'usuari pot editar per identificar el sensor al tauler."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:392
@@ -443,6 +504,8 @@ msgid ""
 "A check-box to allow the user to enable / disable monitoring and display of "
 "the sensor within the panel."
 msgstr ""
+"Una casella de selecció perquè l'usuari pugui activar o desactivar el "
+"monitoratge i la visualització del sensor al tauler."
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:373
@@ -454,6 +517,12 @@ msgid ""
 " finely configured, providing a separate window box for this purpose. (see "
 "<xref linkend=\"sensors-applet-sensor-config-dialog\"/>)"
 msgstr ""
+"La pestanya Sensors de la finestra de preferències proporciona les opcions "
+"per configurar cada sensor individualment. Cada sensor apareix a la llista "
+"sota la seva interfície específica, juntament amb: <_:itemizedlist-1/> El "
+"botó <guibutton>Propietats</guibutton> permet configurar un sensor concret "
+"amb més detall i obre una finestra a part per a aquesta finalitat. (vegeu "
+"<xref linkend=\"sensors-applet-sensor-config-dialog\"/>)"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:404
@@ -470,6 +539,12 @@ msgid ""
 "well as set the color for the thermometer displayed within the icons of "
 "temperature sensors."
 msgstr ""
+"Cada sensor es pot configurar amb diverses opcions, entre les quals hi ha la "
+"possibilitat de canviar l'escala del valor del sensor i d'executar una "
+"alarma si s'arriba a un determinat valor baix o alt. També es pot "
+"seleccionar la icona del sensor, si cal. Els valors alt i baix s'utilitzen "
+"per ajustar l'escala de la gràfica i per establir el color del termòmetre "
+"que es mostra a les icones dels sensors de temperatura."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:414
@@ -479,43 +554,50 @@ msgid ""
 "read, it is first multiplied by the 'multiplier' and summed with the "
 "'offset' to produce the final value."
 msgstr ""
+"L'escala del valor del sensor es pot canviar de manera lineal: l'usuari pot "
+"especificar un multiplicador i un desajust per a cada sensor. Cada vegada "
+"que es llegeix el valor d'un sensor, primer es multiplica pel «multiplicador"
+"» i després se li suma el «desajust» per obtenir el valor final."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:423
 msgid "<guilabel>Sensor value multiplier</guilabel>"
-msgstr ""
+msgstr "<guilabel>Multiplicador del valor del sensor</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:427
 msgid ""
 "This option allows the user to specify the multiplier of the sensor value."
 msgstr ""
+"Aquesta opció permet a l'usuari especificar el multiplicador del valor del "
+"sensor."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:429
 msgid "Default: 1.0"
-msgstr ""
+msgstr "Per defecte: 1,0"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:434
 msgid "<guilabel>Sensor value offset</guilabel>"
-msgstr ""
+msgstr "<guilabel>Desajust del valor del sensor</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:438
 msgid ""
 "This option allows the user to specify the offset for the sensor value."
 msgstr ""
+"Aquesta opció permet a l'usuari especificar el desajust del valor del sensor."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:440
 msgid "Default: 0.0"
-msgstr ""
+msgstr "Per defecte: 0,0"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:444
 msgid "<guilabel>Sensor low value</guilabel>"
-msgstr ""
+msgstr "<guilabel>Valor baix del sensor</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:448
@@ -524,16 +606,19 @@ msgid ""
 " This value is also used to scale the display of the graph and temperature "
 "icons."
 msgstr ""
+"El valor per sota del qual s'activa una alarma si el valor del sensor hi "
+"baixa. Aquest valor també s'utilitza per ajustar l'escala de la gràfica i de "
+"les icones de temperatura."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:451 C/index.docbook:462
 msgid "Default: dependent on sensor type"
-msgstr ""
+msgstr "Per defecte: depèn del tipus de sensor"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:455
 msgid "<guilabel>Sensor high value</guilabel>"
-msgstr ""
+msgstr "<guilabel>Valor alt del sensor</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:459
@@ -542,11 +627,14 @@ msgid ""
 " This value is also used to scale the display of the graph and temperature "
 "icons."
 msgstr ""
+"El valor per sobre del qual s'activa una alarma si el valor del sensor el "
+"supera. Aquest valor també s'utilitza per ajustar l'escala de la gràfica i "
+"de les icones de temperatura."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:466
 msgid "<guilabel>Enable alarm</guilabel>"
-msgstr ""
+msgstr "<guilabel>Habilita l'alarma</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:470
@@ -557,21 +645,27 @@ msgid ""
 " enabled), and execute the appropriate Alarm Command every Alarm repeat "
 "interval seconds."
 msgstr ""
+"Aquesta opció permet a l'usuari activar el monitoratge d'alarmes per a "
+"aquest sensor. Quan el valor del sensor supera el valor alt o baixa per sota "
+"del valor baix, es produeix la condició d'alarma. Això mostrarà una "
+"notificació a l'usuari (si estan activades) i executarà l'ordre d'alarma "
+"corresponent cada vegada que passin els segons de l'interval de repetició de "
+"l'alarma."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:477
 msgid "Default: disabled"
-msgstr ""
+msgstr "Per defecte: desactivat"
 
 #. (itstool) path: note/para
 #: C/index.docbook:479
 msgid "Alarms will only execute for active sensors"
-msgstr ""
+msgstr "Les alarmes només s'executen per als sensors actius"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:486
 msgid "<guilabel>Alarm repeat interval (secs)</guilabel>"
-msgstr ""
+msgstr "<guilabel>Interval de repetició de l'alarma (s)</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:490
@@ -580,11 +674,14 @@ msgid ""
 "value of 0 specifies to execute the alarm once only when the alarm condition"
 " occurs."
 msgstr ""
+"Amb quina freqüència s'executa l'ordre d'alarma mentre es compleix la "
+"condició d'alarma. Un valor de 0 indica que l'alarma s'executa una sola "
+"vegada, quan es produeix la condició d'alarma."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:495
 msgid "Default: 0 seconds"
-msgstr ""
+msgstr "Per defecte: 0 segons"
 
 #. (itstool) path: note/para
 #: C/index.docbook:497
@@ -593,11 +690,14 @@ msgid ""
 "time the alarm is executed as well to notify the user that the alarm "
 "condition has occurred."
 msgstr ""
+"Si les notificacions també estan activades, cada vegada que s'executi "
+"l'alarma també es mostrarà una notificació per avisar l'usuari que s'ha "
+"produït la condició d'alarma."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:508
 msgid "<guilabel>High alarm command</guilabel>"
-msgstr ""
+msgstr "<guilabel>Ordre del nivell alt d'alarma</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:512
@@ -605,16 +705,18 @@ msgid ""
 "The command to be executed at each repeat interval when the sensor value is "
 "equal to or above the upper limit."
 msgstr ""
+"L'ordre que s'executa a cada interval de repetició quan el valor del sensor "
+"és igual o superior al límit superior."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:515 C/index.docbook:527
 msgid "Default: none"
-msgstr ""
+msgstr "Per defecte: cap"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:520
 msgid "<guilabel>Low alarm command</guilabel>"
-msgstr ""
+msgstr "<guilabel>Ordre del nivell baix d'alarma</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:524
@@ -622,11 +724,13 @@ msgid ""
 "The command to be executed at each repeat interval when the sensor value is "
 "equal to or below the lower limit."
 msgstr ""
+"L'ordre que s'executa a cada interval de repetició quan el valor del sensor "
+"és igual o inferior al límit inferior."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:531
 msgid "<guilabel>Play a sound when the alarm occurs</guilabel>"
-msgstr ""
+msgstr "<guilabel>Reprodueix un so quan es produeix l'alarma</guilabel>"
 
 #. (itstool) path: para/screen
 #: C/index.docbook:548
@@ -635,6 +739,8 @@ msgid ""
 "<userinput><command>esdplay "
 "/usr/share/sounds/gnibbles/gobble.wav</command></userinput>"
 msgstr ""
+"<userinput><command>esdplay /usr/share/sounds/gnibbles/gobble.wav</command></"
+"userinput>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:535
@@ -645,12 +751,19 @@ msgid ""
 "<command>aplay</command> which is the default ALSA sound player). "
 "<_:screen-1/>"
 msgstr ""
+"Podeu reproduir un so quan es produeix l'alarma amb l'ordre <command>"
+"esdplay</command>, que hauria d'estar disponible com a part de la "
+"instal·lació estàndard de MATE. (Nota: si això no funciona, també podeu "
+"provar <command>aplay</command>, que és el reproductor de so per defecte "
+"d'ALSA). <_:screen-1/>"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:554
 msgid ""
 "<guilabel>Pop-up a window to notify that the alarm has occurred</guilabel>"
 msgstr ""
+"<guilabel>Mostra una finestra emergent per avisar que s'ha produït l'alarma</"
+"guilabel>"
 
 #. (itstool) path: para/screen
 #: C/index.docbook:566
@@ -659,6 +772,8 @@ msgid ""
 "<userinput><command>zenity --warning --title=\"Sensor Alarm\" "
 "--text=\"Sensor Alarm occurred\"</command></userinput>"
 msgstr ""
+"<userinput><command>zenity --warning --title=\"Sensor Alarm\" --"
+"text=\"Sensor Alarm occurred\"</command></userinput>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:559
@@ -669,12 +784,18 @@ msgid ""
 "more information regarding Zenity please consult the Zenity <ulink "
 "type=\"help\" url=\"help:zenity\">documentation</ulink>."
 msgstr ""
+"El programa <command>zenity</command> es pot utilitzar per crear quadres de "
+"diàleg que es mostren a la pantalla actual de l'usuari i, per tant, per "
+"crear notificacions emergents que avisin que s'ha produït l'alarma. "
+"<_:screen-1/> Per a més informació sobre el Zenity, consulteu la <ulink "
+"type=\"help\" url=\"help:zenity\">documentació</ulink> del Zenity."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:575
 msgid ""
 "<guilabel> Combine multiple commands into one alarm command </guilabel>"
 msgstr ""
+"<guilabel> Combina diverses ordres en una sola ordre d'alarma </guilabel>"
 
 #. (itstool) path: para/screen
 #: C/index.docbook:587
@@ -684,6 +805,9 @@ msgid ""
 " zenity --warning --title=\"Sensor Alarm\" --text=\"Sensor Alarm "
 "occurred\"</command></userinput>"
 msgstr ""
+"<userinput><command>esdplay /usr/share/sounds/gnibbles/gobble.wav &amp;&amp; "
+"zenity --warning --title=\"Sensor Alarm\" --text=\"Sensor Alarm occurred\"</"
+"command></userinput>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:581
@@ -692,11 +816,14 @@ msgid ""
 "\"&amp;&amp;\" construct to separate them. To play a sound and pop-up a "
 "dialog via Zenity the following command can be used: <_:screen-1/>"
 msgstr ""
+"Es poden executar diverses ordres l'una darrere l'altra separant-les amb la "
+"construcció «&amp;&amp;». Per reproduir un so i mostrar un diàleg emergent "
+"amb el Zenity, es pot utilitzar l'ordre següent: <_:screen-1/>"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:597
 msgid "<guilabel>Sensor icon</guilabel>"
-msgstr ""
+msgstr "<guilabel>Icona del sensor</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:601
@@ -704,16 +831,18 @@ msgid ""
 "Provides a list of available icons to allow the user to select one to "
 "represent this sensor."
 msgstr ""
+"Proporciona una llista de les icones disponibles perquè l'usuari en pugui "
+"seleccionar una per representar aquest sensor."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:606
 msgid "<guilabel>Graph color</guilabel>"
-msgstr ""
+msgstr "<guilabel>Color de la gràfica</guilabel>"
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:610
 msgid "The color to use to display the graph for the sensor."
-msgstr ""
+msgstr "El color que s'utilitza per mostrar la gràfica del sensor."
 
 #. (itstool) path: note/para
 #: C/index.docbook:613
@@ -721,6 +850,8 @@ msgid ""
 "To accurately display graphs both the high and low values for the sensor "
 "need to be set correctly."
 msgstr ""
+"Per mostrar les gràfiques amb precisió, cal que els valors alt i baix del "
+"sensor estiguin establerts correctament."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:644
@@ -737,6 +868,13 @@ msgid ""
 "visit the <ulink url=\"https://github.com/mate-desktop/mate-sensors-"
 "applet/\" type=\"http\">MATE Sensors Applet Project Homepage</ulink>."
 msgstr ""
+"La miniaplicació de sensors original la va escriure Alex Murray (<email>"
+"murray.alex@gmail.com</email>). L'equip de desenvolupament de MATE continua "
+"el desenvolupament de la <application>miniaplicació de sensors de MATE</"
+"application>. Per obtenir més informació sobre la <application>miniaplicació "
+"de sensors de MATE</application>, visiteu la <ulink url=\"https://github.com/"
+"mate-desktop/mate-sensors-applet/\" type=\"http\">pàgina inicial del "
+"projecte de la miniaplicació de sensors de MATE</ulink>."
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:653
@@ -760,6 +898,12 @@ msgid ""
 "url=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt\">link</ulink>, "
 "or in the file COPYING included with the source code of this program."
 msgstr ""
+"Aquest programa es distribueix sota els termes de la Llicència pública "
+"general de GNU tal com la publica la Free Software Foundation; ja sigui la "
+"versió 2 de la Llicència o (si ho preferiu) qualsevol versió posterior. "
+"Podeu trobar una còpia d'aquesta llicència en aquest <ulink type=\"https\" "
+"url=\"https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt\">enllaç</ulink> "
+"o al fitxer COPYING inclòs amb el codi font d'aquest programa."
 
 #. (itstool) path: para/ulink
 #: C/legal.xml:9
